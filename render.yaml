@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: autopart-pro
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: APP_TOKEN
+        generateValue: true
+      - key: HOST
+        value: 0.0.0.0
+      - key: DATA_FILE
+        value: feed.empty.json
